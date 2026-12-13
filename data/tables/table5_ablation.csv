@@ -1,0 +1,5 @@
+Model,Clinical (8),EEG (5 delta),Hodge (soremp),Accuracy,F1,AUC,Sensitivity
+GCN (clinical only),✓,✗,✗,0.952,0.909,1.0,1.0
+GCN + EEG (5 delta),✓,✓,✗,0.952,0.889,0.988,0.8
+GCN + Hodge (soremp_edge),✓,✗,✓,0.857,0.727,0.875,0.8
+GCN + EEG + Hodge (Ours),✓,✓,✓,0.952,0.889,0.988,0.8

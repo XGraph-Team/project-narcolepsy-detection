@@ -1,0 +1,4 @@
+Group,N,Total Epochs,Mean Epochs,Min Epochs,Max Epochs
+All,21,21531,1025.3,812,1519
+Narcolepsy,5,5591,1118.2,812,1519
+Normal,16,15940,996.2,852,1140

@@ -1,0 +1,8 @@
+Subject,Label,Model,REM_latency,SOREMP,WASO,REM_pct,SOREMP_edge,Explanation
+narco1,Narcolepsy,LLaMA-3-8B,6.0,5,60,36.4,0.0778,"This patient has been diagnosed as having severe obstructive apnea and hypopneas during NREM stage II-III of SWS. The following information was obtained from his polysomnography:
+Apneic index = 30/hour; AHI = 25/ hour;
+Respiratory disturbance index RDI = 27 /hour;
+Mean Sp02 nadir <80% for >1 minute"
+n1,Normal,LLaMA-3-8B,80.5,3,28,21.0,0.0,This patient has no evidence of obstructive apnea or hypopneas.
+narco1,Narcolepsy,BioMistral-7B,6.0,5,60,36.4,0.0778,"The patient's polysomnography results support a diagnosis of narcolepsy type I with cataplexy based upon an extremely low REM latency and multiple occurrences of sleep-onset REM periods (SOREMs). Additionally, the high percentage of time spent in rapid eye movement (REM) sleep further supports this conclusion."
+n1,Normal,BioMistral-7B,80.5,3,28,21.0,0.0,"The patient's polysomnography results indicate that they experienced normal sleep with an unremarkable architecture and duration as evidenced by their relatively long rapid eye movement (REM) latency of approximately 80.5 minutes, minimal stage one non-rapid eye movement (N1) sleep at only 2.9 percent, and negligible amount of slow wave activity in both deep non-rapid eye movement (N3) sleep and rapid eye movement (REM). Additionally, there were neither any significant wake after sleep onset episodes nor excessive daytime sleepiness observed during the study period."
